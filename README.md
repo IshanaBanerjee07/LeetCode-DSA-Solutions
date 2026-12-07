@@ -19,6 +19,7 @@ I solve LeetCode problems by understanding brute force approaches first and then
 | #   | Problem              | Difficulty |         Approach        | Time Complexity |
 
 | 485 | Max Consecutive Ones | Easy       | Brute Force, Single Pass| O(n²), O(n)     |    
+| 58  | Length of Last Word  | Easy       | Using Split, Traversal  | O(n), O(n)      |
 
 
 ## Language
