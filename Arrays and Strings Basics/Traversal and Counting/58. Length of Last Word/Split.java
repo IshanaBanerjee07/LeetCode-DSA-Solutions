@@ -1,11 +1,9 @@
 class Solution {
     public int lengthOfLastWord(String s) {
-        String[] words = s.trim().split("\\s+");
-
-    if (words[0].isEmpty()) {
-        return 0;
-    }
-
-        return words[words.length - 1].length();
+        String [] word=s.trim().split(" ");
+        if(word.length==0){
+          return 0;
+        }
+        return word[word.length-1].length();
     }
 }
